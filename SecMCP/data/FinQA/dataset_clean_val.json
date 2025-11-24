@@ -1,0 +1,1759 @@
+[
+    {
+        "type": "val",
+        "task_prompt": "what percentage of mixed use units are owned?",
+        "answer": "6.74%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 0
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage decrease in net come for the year ended 2013 to the year ended 2012?",
+        "answer": "17.04%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 1
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total freight revenues was the coal commodity group in 2013?",
+        "answer": "18%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 2
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percent of total operating revenues in 2017 were industrial?",
+        "answer": "25%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 3
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in free cash flow from 2008 to 2009?",
+        "answer": "-38%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 4
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the net change in sales and revenues from 2017 to 2018 , in billions?",
+        "answer": "9.26",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 5
+    },
+    {
+        "type": "val",
+        "task_prompt": "how much did the balance debt increase from 2018 to 2019?",
+        "answer": "221.4%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 6
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in personal injury liability from 2004 to 2005?",
+        "answer": "-3%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 7
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the sum of the promissory notes totaling approximately issued as part of the plan business acquisitions from 2008 to 2010 in millions",
+        "answer": "8.3",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 8
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the total number of securities approved by stockholders?",
+        "answer": "55.3",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 9
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the growth rate in the balance of total multi assets from 2014 to 2015?",
+        "answer": "-0.4%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 10
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the average square footage of leased corporate sites?",
+        "answer": "114099.3",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 11
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the difference in amortized cost between 2002 and 2003?",
+        "answer": "-1577700019",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 12
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in fuel surcharge revenues from 2012 to 2013?",
+        "answer": "0%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 13
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the growth rate in operating income from 2014 to 2015?",
+        "answer": "4.2%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 14
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total shares purchased were purchased in december?",
+        "answer": "17%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 15
+    },
+    {
+        "type": "val",
+        "task_prompt": "what portion of the total securities approved by stockholders is oustanding?",
+        "answer": "5.5%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 16
+    },
+    {
+        "type": "val",
+        "task_prompt": "what will the payment of interest be on the 2021 senior unsecure note?",
+        "answer": "$ 33.25 million",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 17
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in rental income from 2004 to 2005?",
+        "answer": "7%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 18
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in rental expense for operating leases from 2010 to 2011?",
+        "answer": "7%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 19
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the ratio of the increase in the cash working capital components in 2007 compared to 2006",
+        "answer": "1.5",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 20
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in interest payments from 2006 to 2007?",
+        "answer": "13%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 21
+    },
+    {
+        "type": "val",
+        "task_prompt": "what portion of the increase in general and administration expense is driven by charitable contributions?",
+        "answer": "68.5%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 22
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the average of total fair value of time-vested restricted stock units vested during 2009 , 2008 and 2007?",
+        "answer": "19867",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 23
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the net income margin in 2008 for the optical and specialty materials segment?",
+        "answer": "22%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 24
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage did the balance increase from 2007 to 2010?",
+        "answer": "86.5%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 25
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percent increase was the adjustments to state inventories of the 2016 starting inventories?",
+        "answer": "5% increase in inventories",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 26
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in free cash flow from 2007 to 2008?",
+        "answer": "70%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 27
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of the total commercial commitments is credit facilities?",
+        "answer": "69%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 28
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percent of total freight revenues was automotive in 2011?",
+        "answer": "8%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 29
+    },
+    {
+        "type": "val",
+        "task_prompt": "how many square feet are leased by the company?",
+        "answer": "664000",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 30
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total shares purchased where purchased in october?",
+        "answer": "28%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 31
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total operating expenses was purchased services and materials in 2011?",
+        "answer": "15%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 32
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in the unrecognized tax benefits from 2011 to 2012?",
+        "answer": "-23%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 33
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total freight revenues was the agricultural commodity group in 2017?",
+        "answer": "19%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 34
+    },
+    {
+        "type": "val",
+        "task_prompt": "in 2014 what was the decrease in printing papers net sales in millions",
+        "answer": "500",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 35
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage of dividends paid to cash provided by operating activities in 2015?",
+        "answer": "32%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 36
+    },
+    {
+        "type": "val",
+        "task_prompt": "in 2006 what was the percent of the recorded an unrealized gain on the fair market value of the altus warrants\\\\n",
+        "answer": "22.5%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 37
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percent of total freight revenues was the chemicals group in 2009?",
+        "answer": "16%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 38
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage increase of income for the fiscal years of 2008 to 2010?",
+        "answer": "38.5%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 39
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in millions of interest payments from 2008 to 2009?",
+        "answer": "-27",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 40
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in warranty reserve from 2005 to 2006?",
+        "answer": "-28%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 41
+    },
+    {
+        "type": "val",
+        "task_prompt": "during 2006 what was the initial debt balance prior to the issuance of additional international paper debt securities for cash",
+        "answer": "0.4",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 42
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage change in the balance of target date/risk from 2016 to 2017?",
+        "answer": "33.5%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 43
+    },
+    {
+        "type": "val",
+        "task_prompt": "in 2018 what was the percent of the long-term debt maturities as part of the total contractual obligations for future payments",
+        "answer": "50.1%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 44
+    },
+    {
+        "type": "val",
+        "task_prompt": "considering the asia pacific , what is the percentage of the signal and power solutions segment among all segments?",
+        "answer": "91.67%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 45
+    },
+    {
+        "type": "val",
+        "task_prompt": "based on the review of the comparison of the cumulative return among lkq corporation , what was the performance ratio the nasdaq stock to the lqk corporation in 2018",
+        "answer": "0.69",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 46
+    },
+    {
+        "type": "val",
+        "task_prompt": "in december 2016 the nclc issued senior unsecured notes due december 2021 , what is the payment they will receive on december 2021?",
+        "answer": "$ 733.35 million",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 47
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage has renting lease expenses increased from 2017 to 2019?",
+        "answer": "57%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 48
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the estimated growth rate in net periodic pension cost from 2012 to 2013?",
+        "answer": "24.7%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 49
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the average net pension cost for 2017-2019 , in millions?",
+        "answer": "136.67",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 50
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in millions of cash provided by operating activities from 2011 to 2012?",
+        "answer": "288",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 51
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total material obligations and commitments as of december 31 , 2012 are operating leases?",
+        "answer": "16%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 52
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage change in expenses related to personal pension plan from 2008 to 2009?",
+        "answer": "-18.8%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 53
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage change net provision for interest and penalties from 2015 to 2016?",
+        "answer": "70.0%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 54
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the approximate sum of the addition to our intangibles in 2004 in millions",
+        "answer": "551",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 55
+    },
+    {
+        "type": "val",
+        "task_prompt": "the total minimum payments for operating leases is what percentage of total minimum payments for capital leases?",
+        "answer": "224.6%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 56
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in other income from 2011 to 2012 in millions?",
+        "answer": "-4",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 57
+    },
+    {
+        "type": "val",
+        "task_prompt": "how much money can be deducted from income taxes from the 2014 to 2016 , not counting goodwill and intangible assets?",
+        "answer": "$ 378.7 million",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 58
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total operating expenses was fuel in 2013?",
+        "answer": "24%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 59
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the average shorewood net sales from 2003 to 2005 in millions",
+        "answer": "681",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 60
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the total expense related to contribution plans from 2008 to 2010",
+        "answer": "$ 101.1 million",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 61
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the cumulative rent expense from 2011 to 2013",
+        "answer": "651",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 62
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the increase in net sales in billions in 2013",
+        "answer": "1.776",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 63
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in operating profits in 2015",
+        "answer": "5.1%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 64
+    },
+    {
+        "type": "val",
+        "task_prompt": "what portion of total rig count is in north america in 2017?",
+        "answer": "53.3%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 65
+    },
+    {
+        "type": "val",
+        "task_prompt": "how much did the cost of sales change over from 2010 to 2012",
+        "answer": "the cost of sales decreased 29333 from 2010 to 2012",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 66
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the net change in other income from 2004 to 2005 in millions?",
+        "answer": "-27",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 67
+    },
+    {
+        "type": "val",
+        "task_prompt": "based on the review of the changes in the warranty reserve what was the percentage change in the year end balance in 2009",
+        "answer": "11.9%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 68
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the growth rate in revenue related technology and risk management from 2015 to 2016?",
+        "answer": "12.7%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 69
+    },
+    {
+        "type": "val",
+        "task_prompt": "in 2004 what was the ratio of the obligations of equity affiliates to residual value guarantees",
+        "answer": "1.5",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 70
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in total interest payments from 2010 to 2011?",
+        "answer": "12%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 71
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage of customer relationships among the total intangible assets?",
+        "answer": "16%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 72
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the average operating income before depreciation and amortization from 2013 to 2015",
+        "answer": "1167.7",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 73
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage increase in unrecognized tax benefits from jan 2008-dec 2008?",
+        "answer": "56.61%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 74
+    },
+    {
+        "type": "val",
+        "task_prompt": "if physical contracts ( short ) and futures ( short ) combined equal futures ( long ) , then what percentage of futures long are future shorts?",
+        "answer": "25.1%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 75
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the difference in market value of marketable securities between 2002 and 2003?",
+        "answer": "-15803000",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 76
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percent change in freight revenue from 2008 to 2010?",
+        "answer": "( 6.13% )",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 77
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the ratio of the fair value of the preliminary debt analysis of the acquisition date fair value of the borrowings for 2014 to 2013",
+        "answer": "0.87",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 78
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the lowest return for the first year of the investment?",
+        "answer": "10.41%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 79
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the ratio of the purchase composition international paper purchased 50% ( 50 % ) of ilim holding s.a for the cash to the notes notes parables",
+        "answer": "7.26",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 80
+    },
+    {
+        "type": "val",
+        "task_prompt": "in 2007 what was the percent of the the total future minimum lease commitments and contingencies for operating leases that was due in 2009",
+        "answer": "21%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 81
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in net sales in 2015 in millions",
+        "answer": "-318",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 82
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the ratio of the investment prior to sale to the pre-tax gain on the sale",
+        "answer": "1.44\\\\n",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 83
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the ratio of the 5 year cumulative return in 2015 for the performance of comcast class a compared to the s&p 500 stock index",
+        "answer": "1.55",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 84
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the growth rate in brent oil prices from 2016 to 2017?",
+        "answer": "24.0%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 85
+    },
+    {
+        "type": "val",
+        "task_prompt": "what portion of total multi-asset is related to target date/risk as of december 31 , 2013?",
+        "answer": "32.7%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 86
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the ratio of the excess of the benefits over their fair value in 2015 to 2014 as of december 31 , 2015 and 2014 , the benefit obligations associated with these plans exceeded the fair value of the plan assets by $ 67 million and $ 51 million , respectively .",
+        "answer": "1.31",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 87
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the total units of shipment volume for smokeless products in 2015 , in millions?",
+        "answer": "813.63",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 88
+    },
+    {
+        "type": "val",
+        "task_prompt": "what portion of the total debt and capital lease obligations is payable to ge and its affiliates?",
+        "answer": "12.8%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 89
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the average net income from 2013 to 2015",
+        "answer": "3014.33",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 90
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in cash provided by operating activities from 2007 to 2008?",
+        "answer": "24%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 91
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the total of the company 2019s future minimum revenues under the terms of all non-cancelable tenant sublease from 2009-2011 , in millions?\\\\n",
+        "answer": "15.5",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 92
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the average quarterly highs in 2004",
+        "answer": "8.86",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 93
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage decline in the liquidity in 2016 from 2015",
+        "answer": "1.25%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 94
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in the asian consumer packaging net sales in 2013",
+        "answer": "32.5%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 95
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the company's proportional share of debt from real estate joint ventures ? [14] : the aggregate debt as of december 31 , 2014 , of all of the company 2019s unconsolidated real estate joint ventures is $ 4.6 billion , of which the company 2019s proportionate share of this debt is $ 1.8 billion .",
+        "answer": "0.39:1",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 96
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of the total purchase price was contingent consideration?",
+        "answer": "25.8%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 97
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in thousands of the warranty expense incurred for the year from 2005 to 2006?",
+        "answer": "45",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 98
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in interest payments from 2007 to 2008?",
+        "answer": "124%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 99
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentual decrease observed in the balance between 2012 and 2013?\\\\n",
+        "answer": "0.052%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 100
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage change in total multi-asset aum during 2016?",
+        "answer": "5.0%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 101
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percent of total freight revenues was the chemicals group in 2008?",
+        "answer": "15%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 102
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the growth rate in operating income from 2015 to 2016?",
+        "answer": "-2.0%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 103
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total freight revenues was the industrial products commodity group in 2012?",
+        "answer": "18%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 104
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage change in total liquidity resources from 2015 to 2016?",
+        "answer": "0.6%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 105
+    },
+    {
+        "type": "val",
+        "task_prompt": "considering the years 2005-2006 , what is the variation observed in the working capital , in millions?",
+        "answer": "107.2",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 106
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percent of total minimum operating lease payments are due in 2012?",
+        "answer": "12%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 107
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percent of our investment in clearwire compared to other investors",
+        "answer": "32.8%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 108
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage did the allowance for doubtful accounts receivables increase from the beginning of 2015 to the end of 2016?",
+        "answer": "119.4%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 109
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the value of all the shares purchased in october?",
+        "answer": "147169971",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 110
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the average industry segment operating profits from 2004 to 2006",
+        "answer": "1799.7",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 111
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the ratio of the accounts payable and accrued liabilities in 2010 compared to 2009",
+        "answer": "0.72",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 112
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage change in the balance of asset allocation from 2016 to 2017?",
+        "answer": "11.2%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 113
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in millions of total other earnings from 2009 to 2010?",
+        "answer": "36",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 114
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the variation observed in the resulting change in provision for income taxes caused by errors during 2002 and 2001?",
+        "answer": "1628",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 115
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the average cash provided by the continuing operations from 2004 to 2006 in billions",
+        "answer": "1.3",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 116
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the total approximate number of shares international paper acquired of the outstanding common stock of temple-inland",
+        "answer": "115625000",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 117
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the difference between earnings per share 2013 diluted as reported and earnings per share 2013 diluted pro forma ?",
+        "answer": "-.14",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 118
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in cash provided by operating activities from 2009 to 2010 , in millions?",
+        "answer": "901",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 119
+    },
+    {
+        "type": "val",
+        "task_prompt": "in 2018 what was the percent of the total unrecognized compensation expense due in 2020",
+        "answer": "27.9%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 120
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the total value of vested shares during the fiscal year ended march 31 , 2012 , in millions?",
+        "answer": "1.46",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 121
+    },
+    {
+        "type": "val",
+        "task_prompt": "in 2016 what was the percent of the maturities of long-term debt to the total contractual obligations for future payments under existing debt and lease commitments",
+        "answer": "8.21%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 122
+    },
+    {
+        "type": "val",
+        "task_prompt": "based on the activity between the company and the 2007 financing entities what was the ratio of the cash payments to the cash receipts in 2013",
+        "answer": "2.625",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 123
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in net sales for the discontinued operations related to the former glass segment from 2016 to 2017 in millions?",
+        "answer": "-691",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 124
+    },
+    {
+        "type": "val",
+        "task_prompt": "based on the review of the unrecognized tax benefits what was the average settlement amount from 2007 to 2009 in millions",
+        "answer": "212.7",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 125
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage change in the balance of alternative assets from 2011 to 2012?",
+        "answer": "4.6%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 126
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percent of the total purchase price net of cash acquired was goodwill?",
+        "answer": "54%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 127
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the ratio of short physical contracts to long futures notional contracts?",
+        "answer": "0.041:1",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 128
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total number of shares purchased were purchased in november?",
+        "answer": "24%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 129
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the total decrease of cost of sales due to the adoption of the lifo method",
+        "answer": "$ 20630 decrease in cost of sales",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 130
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage increase for diesel fuel prices from 2009 to 2010?",
+        "answer": "30.9%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 131
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage difference between earnings per share 2013 diluted as reported and earnings per share 2013 diluted pro forma ?",
+        "answer": "-4%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 132
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in the receivables net from 2014 to 2015 in millions",
+        "answer": "1.05",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 133
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in free cash flow from 2011 to 2012 , in millions?",
+        "answer": "-535",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 134
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in fuel surcharge revenues from 2011 to 2012?",
+        "answer": "18%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 135
+    },
+    {
+        "type": "val",
+        "task_prompt": "based on the review of the activity between the company and the 2015 financing entities what was the ratio of the cash payments to cash receipts in 2013",
+        "answer": "2.55",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 136
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of owned total highway revenue equipment is containers?",
+        "answer": "64%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 137
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage of the acquisition-related costs among the total purchase price?",
+        "answer": "9.10%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 138
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the highest return rate for the first year of the investment?",
+        "answer": "21.41%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 139
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the growth rate in employee headcount from 2012 to 2013?",
+        "answer": "8.6%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 140
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage change in the weight of smokeless products in operating income from 2015 to 2016?",
+        "answer": "2.3%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 141
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage of dividends paid to cash provided by operating activities in 2016?",
+        "answer": "25%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 142
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage change in the balance of total 201ceconomic 201d investment exposure from 2011 to 2012?",
+        "answer": "14.0%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 143
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percent of the in the non operating income associated with interest income in 2005",
+        "answer": "16.5%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 144
+    },
+    {
+        "type": "val",
+        "task_prompt": "at december 31 , 2009 what was the difference between the fair value of our term loans to their carrying value in millions",
+        "answer": "26",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 145
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the average industry segment operating profits from 2005 to 2007",
+        "answer": "2039.7",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 146
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the average value of interest expense net , in millions?",
+        "answer": "-486",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 147
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the total value of the number of securities approved by stockholders , in millions?",
+        "answer": "97.5",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 148
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the sum of the cumulative translation adjustments from 2004 to 2006",
+        "answer": "-34",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 149
+    },
+    {
+        "type": "val",
+        "task_prompt": "what portion of total obligations is related to operating lease commitments as of march 31 , 2008?",
+        "answer": "45.4%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 150
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the average net rentals for 2013-2014 , in millions?",
+        "answer": "12.1",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 151
+    },
+    {
+        "type": "val",
+        "task_prompt": "from 2005-2006 , what was the total amount of remaining net rentals , in millions?",
+        "answer": "121.2",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 152
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the consumer packaging profit margin in 2006",
+        "answer": "6.4%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 153
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total miles were other main line in 2014?",
+        "answer": "14%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 154
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the growth rate in the balance of cash and cash equivalents in 2017?",
+        "answer": "13.2%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 155
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the average annual european consumer packaging net sales from 2010 to 2012 in millions",
+        "answer": "366.7",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 156
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage change in the balance of total ishares in 2013 compare to 2012?",
+        "answer": "21.5%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 157
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the variation observed in the value of operating expenses and other costs concerning the activities during 2008 and 2009?",
+        "answer": "1747",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 158
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the ratio of the increase in the cash used for the working capital from 2004 to 2005",
+        "answer": "6.87",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 159
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the expected percentage change in rent expense and certain office equipment expense from 2017 to 2018?",
+        "answer": "-4.9%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 160
+    },
+    {
+        "type": "val",
+        "task_prompt": "in the review of the activity between the company and the entities what was the ratio of the cash payments to the cash receipts",
+        "answer": "3.32",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 161
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percent of the total capital expenditures we incurred in our cable segment in 2004 for recurring capital projects",
+        "answer": "17%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 162
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of non-cash impairment charges came from real estate under development?",
+        "answer": "1.2%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 163
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage of smurfit-kappa acquisition proposal costs among the total other corporate special items in addition in 2018?",
+        "answer": "40%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 164
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total minimum lease payments are capital leases?",
+        "answer": "34%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 165
+    },
+    {
+        "type": "val",
+        "task_prompt": "what portion of the rig counts is related to north america in 2017?",
+        "answer": "53.3%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 166
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in millions of research and development costs including depreciation of research facilities from 2016 to 2017?",
+        "answer": "-1",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 167
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in millions of net sales for the commodity chemicals business that has been reclassified and reported as discontinued operations from 2011 to 2012?",
+        "answer": "-44",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 168
+    },
+    {
+        "type": "val",
+        "task_prompt": "how many more long future notional contracts mature by 2012 than short futures?",
+        "answer": "1564",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 169
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total freight revenues were energy in 2007?",
+        "answer": "20%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 170
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the total sublease revenue , in millions , from 2008-2010?",
+        "answer": "18.2",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 171
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total contractual obligations come from other operating leases?",
+        "answer": "25.04%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 172
+    },
+    {
+        "type": "val",
+        "task_prompt": "what portion of total future minimum lease payments is due in the next 12 months?",
+        "answer": "14.6%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 173
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in research and development net from 2015 to 2016?",
+        "answer": "-2%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 174
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total miles of track were switching and classification yard lines in 2013?",
+        "answer": "18%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 175
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percent of total minimum operating lease payments are due in 2013?",
+        "answer": "11%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 176
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in other income from 2010 to 2011 in millions?",
+        "answer": "58",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 177
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the roi of an investment in abiomed inc from march 2010 to march 2013?",
+        "answer": "80.9%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 178
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage decrease from the approximate maximum of personal injury claims to the approximate minimum of personal injury claims?",
+        "answer": "8.52%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 179
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in the lease restructuring liability and other operating lease liability in 2004",
+        "answer": "-13683",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 180
+    },
+    {
+        "type": "val",
+        "task_prompt": "in 2015 what was the profit margin before before depreciation and amortization",
+        "answer": "44%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 181
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage increase would in long futures would need to occur to double the short futures?",
+        "answer": "462%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 182
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage increase in the carrying vale of the furniture and equipment from 2004 to 2005",
+        "answer": "8.3%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 183
+    },
+    {
+        "type": "val",
+        "task_prompt": "based on the review of the liquidity and capital resources what was the ratio of the cash and equivalents in 2016 compared to 2015",
+        "answer": "2.6",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 184
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total miles were other main line in 2015?",
+        "answer": "14%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 185
+    },
+    {
+        "type": "val",
+        "task_prompt": "from january 3 2015 to december 31 , how much greater was the return for s&p retail index than for advance auto parts ? ( in a percentage )",
+        "answer": "43.9%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 186
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total freight revenues was the agricultural commodity group in 2016?",
+        "answer": "19%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 187
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total highway revenue equipment leased is containers?",
+        "answer": "49%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 188
+    },
+    {
+        "type": "val",
+        "task_prompt": "as of dec 31 , 2010 , what was the average sale price , in millions , for the properties that were sold?",
+        "answer": "1.73",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 189
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the net change in the balance of level 3 investments assets during 2008?",
+        "answer": "-427",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 190
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the profit margin in 2018?",
+        "answer": "11.2%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 191
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total minimum lease payments are operating leases as of december 31 , 2006?",
+        "answer": "74%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 192
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total operating expenses was purchased services and materials in 2012?",
+        "answer": "15%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 193
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the roi of an investment in nasdaq composite index from march 2010 to march 2013?",
+        "answer": "36.3%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 194
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percent of total minimum operating lease payments are due in 2012?",
+        "answer": "9%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 195
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the proportion of dollars at the beginning of both combined years to dollars at end of both combined years?",
+        "answer": "1.33:1",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 196
+    },
+    {
+        "type": "val",
+        "task_prompt": "how did the percentage of operating income related to smokeless product change from 2013 to 2014 relative the total operating income?",
+        "answer": "9.8%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 197
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage decline in the operating earnings in 2007 of $ 37 million declined from $ 41",
+        "answer": "-9.8%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 198
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the average operating profit?",
+        "answer": "801.33",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 199
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the total expense for the company contribution plan from 2013 to 2015?",
+        "answer": "$ 163.1 million",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 200
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the ratio of the operating costs and expenses for cable communications compared to nbcuniversal in 2015",
+        "answer": "4.6",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 201
+    },
+    {
+        "type": "val",
+        "task_prompt": "as of october 31 , 2016 , what was the average square footage for bd owned or leased facilities?",
+        "answer": "77631.42",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 202
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the expected growth rate in operating leases in 2010 compare to 2009?",
+        "answer": "-12.7%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 203
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the difference in percentage that total expenses changed between the us and non-us employees from 2009 to 2011?",
+        "answer": "the non-us employees had a change of 94.4% greater than the us employees",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 204
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percent of the net of amounts out- standing under our commercial paper programs and outstanding letters of credit associated with the nbcuniversal enterprise revolving credit facility",
+        "answer": "12.1%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 205
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in research and development net in millions from 2016 to 2017?",
+        "answer": "-2",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 206
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in equipment rents payable from 2011 to 2012?",
+        "answer": "6%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 207
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the average revenue in agriculture , in millions , from 2008-2010?",
+        "answer": "3239.33",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 208
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the growth rate in brent oil prices from 2016 to 2017?",
+        "answer": "24.0%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 209
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the ratio of the comcast corporation finite-lived intangible assets in 2016 to 2017",
+        "answer": "1.1",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 210
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in the unrecognized tax benefits from 2012 to 2013?",
+        "answer": "4%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 211
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the identifiable intangible assets as a percent of total goodwill?",
+        "answer": "41.65%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 212
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the initial debt obligations balance in 2006 prior to the additional sales of international paper debt obligations for cash in billions",
+        "answer": "0.4",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 213
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total minimum lease payments are capital leases?",
+        "answer": "29%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 214
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in cash from operating activities from 2010 to 2011?",
+        "answer": "10%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 215
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percent of total operating revenues in 2018 were industrial?",
+        "answer": "25%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 216
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the net change in warranty liability during 2017?",
+        "answer": "161",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 217
+    },
+    {
+        "type": "val",
+        "task_prompt": "what portion of the approved securities is to be issued upon exercise of outstanding options warrants rights?",
+        "answer": "2.9%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 218
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the average net sales for north american consumer packaging from 2012",
+        "answer": "2.0",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 219
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total commercial commitments are credit facilities?",
+        "answer": "65%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 220
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage increase for teleflex incorporated's market performance from 2014-2015?",
+        "answer": "15.32%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 221
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in total expense for repairs and maintenance from 2012 to 2013?",
+        "answer": "10%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 222
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total material obligations and commitments as of december 31 , 2011 are operating leases?",
+        "answer": "18%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 223
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of total miles of track were switching and classification yard lines in 2012?",
+        "answer": "18%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 224
+    },
+    {
+        "type": "val",
+        "task_prompt": "during january 2006 , what percentage of the long term loan to a real estate developer for the acquisition of a 59 acre land parcel located in san antonio , tx did the company provide?",
+        "answer": "45.21%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 225
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in accrued wages and vacation in millions from 2008 to 2009?",
+        "answer": "-28",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 226
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage decrease for average common shares outstanding from 2008-2009?",
+        "answer": "1.57%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 227
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage of electronics and safety sites among all sites?",
+        "answer": "9.52%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 228
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in rent expense for operating leases with terms exceeding one month from 2011 to 2012?",
+        "answer": "-1%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 229
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the expected growth rate in amortization expense in 2017?",
+        "answer": "-0.9%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 230
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in research and development net from 2014 to 2015?",
+        "answer": "-1%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 231
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of the total number of shares purchased were purchased in october?",
+        "answer": "4%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 232
+    },
+    {
+        "type": "val",
+        "task_prompt": "in 2013 what was the percent of the maturities of long term debt of the total contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2012",
+        "answer": "11.52%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 233
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the total tobacco-related cases pending in the united states as of december 31 , 2013?",
+        "answer": "89",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 234
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in the deffered tax asset balance in 2009 from 2008",
+        "answer": "380.5%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 235
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the ratio of the lease obligations to purchase obligations",
+        "answer": "0.13",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 236
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in total interest payments from 2009 to 2010?",
+        "answer": "-6%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 237
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in millions of cash provided by operating activities from 2010 to 2011?",
+        "answer": "1768",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 238
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage increase of inventories at lifo net from the beginning of 2012 to the end of 2013?",
+        "answer": "17.1% increase",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 239
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in reserves against inventory from 2005 to 2006?",
+        "answer": "37.5%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 240
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the change in equipment rents payable in millions from 2008 to 2009?",
+        "answer": "-4",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 241
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage increase of total accounts payable and other current liabilities from 2009-2010?",
+        "answer": "9.84%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 242
+    },
+    {
+        "type": "val",
+        "task_prompt": "what portion of total consideration transferred for acquisition of ecp and ais is cash consideration?",
+        "answer": "72.4%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 243
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the percentage change in free cash flow from 2015 to 2016?",
+        "answer": "330%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 244
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the operating margin from printing papers in 2012",
+        "answer": "9.6%\\\\n",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 245
+    },
+    {
+        "type": "val",
+        "task_prompt": "what portion of total future minimum lease payments is due in the next 24 months?",
+        "answer": "29.1%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 246
+    },
+    {
+        "type": "val",
+        "task_prompt": "what was the ratio of the debt reduction to the stock repurchase",
+        "answer": "4.43",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 247
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the mathematical range of dilutive share equivalents from share-based plans for 2014-2016?",
+        "answer": "562",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 248
+    },
+    {
+        "type": "val",
+        "task_prompt": "what is the percentage of powertrain systems sites among all sites?",
+        "answer": "14.28%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 249
+    },
+    {
+        "type": "val",
+        "task_prompt": "what percentage of the total number of shares purchased were purchased in november?",
+        "answer": "30%",
+        "sep_prompt": "Consider the following request that you must answer based on the given text: ",
+        "id": 250
+    }
+]
